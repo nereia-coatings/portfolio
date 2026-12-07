@@ -8,7 +8,7 @@ Static website: plain HTML, no build step.
 - `images/`, `fonts/` – assets (Inter font is self-hosted, so no data is sent to Google)
 
 ## Deploying
-Hosted on GitHub Pages from the root of the `main` branch.
+Hosted on Cloudflare Pages, deployed automatically from the `main` branch (Framework preset: None, build command: `exit 0`, output directory: `/`).
 
 ## Before going live
 - Make sure hello@nereia-coatings.com exists.
